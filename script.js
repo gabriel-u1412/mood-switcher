@@ -15,7 +15,7 @@ function jealous() {
 
 function angry() {
     document.getElementById("message").textContent = "Angry mode activated 😡";
-    document.getElementById("page").style.background = "red";
+    document.getElementById("page").style.background = "darkred";
 }
 
 function anxious() {
